@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename compilation unit &apos;ex.ThreaddImplements.java&apos; to &apos;ThreadImplements.java&apos;&#x0D;&#x0A;- Original project: &apos;Thread&apos;&#x0D;&#x0A;- Original element: &apos;ex.ThreaddImplements.java&apos;&#x0D;&#x0A;- Renamed element: &apos;ex.ThreadImplements.java&apos;" description="Rename compilation unit &apos;ThreaddImplements.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;ex{ThreaddImplements.java" name="ThreadImplements.java" references="false" stamp="1722078677598" version="1.0"/>
-</session>
