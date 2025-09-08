@@ -33,7 +33,6 @@ public class Ex01 {
       System.out.println();
       
       // 점수의 총합 구하기
-      int 미친새끼야욕하지마;
       int sum = 0;
       
       for(int i = 0; i < scores.length; i++) {
